@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#520d1a">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="一份生日小惊喜，等你亲手拆开。">
+  <title>生日快乐 · 有一份小惊喜等你拆</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238f1d2f'/%3E%3Ctext x='32' y='45' font-size='36' text-anchor='middle' fill='%23f8dfa4'%3E%E5%AF%BF%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/serif-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <div class="ambient" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="frame" aria-hidden="true"></div>
+
+    <main class="stage" id="main">
+
+      <!-- 01 · 封面 -->
+      <section class="step step--cover" id="step1" data-step="1" aria-labelledby="cover-title">
+        <div class="step__inner">
+          <div class="cover">
+            <p class="eyebrow eyebrow--light">
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              A LITTLE SOMETHING FOR YOU
+              <span class="eyebrow__line" aria-hidden="true"></span>
+            </p>
+            <div class="cover__hero">
+              <span class="cover__spark cover__spark--left" aria-hidden="true">✦</span>
+              <h1 class="cover__title" id="cover-title" data-step-heading tabindex="-1">
+                <span class="cover__line">生日</span>
+                <span class="cover__line cover__line--offset">快乐</span>
+              </h1>
+              <span class="cover__seal" aria-hidden="true">今日<br>主角</span>
+              <span class="cover__spark cover__spark--right" aria-hidden="true">✦</span>
+            </div>
+            <p class="cover__script" id="coverScript">写给今天的主角</p>
+            <p class="cover__lead">先别急着许愿。<br>有一份小小惊喜，想亲手交给你。</p>
+            <button class="btn btn--gold" id="startButton" type="button">
+              拆开我的礼物 <span class="btn__arrow" aria-hidden="true">→</span>
+            </button>
+            <p class="cover__hint"><span class="hint-dot" aria-hidden="true"></span>记得看到最后，有一个「真的」</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 · 信封 -->
+      <section class="step step--envelope" id="step2" data-step="2" aria-labelledby="envelope-title" hidden>
+        <div class="step__inner">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__num">01</span><span class="eyebrow__line" aria-hidden="true"></span>WAIT FOR IT</p>
+          <h2 class="step__title" id="envelope-title" data-step-heading tabindex="-1">有一封信，写给你。</h2>
+          <p class="step__sub">轻一点拆，里面装着今天的第一份小惊喜。</p>
+          <button class="envelope-button" id="envelopeButton" type="button" aria-expanded="false" aria-label="打开信封，读这封生日信">
+            <span class="envelope" aria-hidden="true">
+              <span class="envelope__back"></span>
+              <span class="envelope__letter">生日<br>快乐</span>
+              <span class="envelope__front"></span>
+              <span class="envelope__flap"></span>
+              <span class="envelope__seal">启</span>
+            </span>
+          </button>
+          <p class="envelope-instruction" id="envelopeHint">轻点信封</p>
+        </div>
+      </section>
+
+      <!-- 03 · 生日信 -->
+      <section class="step step--letter" id="step3" data-step="3" aria-labelledby="letter-title" hidden>
+        <div class="step__inner">
+          <article class="letter">
+            <p class="letter__kicker">TO · <span data-recipient>今天的主角</span></p>
+            <h2 class="letter__title" id="letter-title" data-step-heading tabindex="-1">生日快乐！</h2>
+            <div class="letter__rule" aria-hidden="true"><span></span><b>✦</b><span></span></div>
+            <div class="letter__body">
+              <p>新的一岁，愿你吃得香、睡得好，喜欢的事都能做成，想去的地方都有人同行。</p>
+              <p>也愿你不用一直很厉害。偶尔偷个懒、发个呆，也一样值得被喜欢。</p>
+              <p>今天，就理直气壮地当主角吧。</p>
+            </div>
+            <p class="letter__sign">—— <span data-sender>一个记得你生日的朋友</span></p>
+            <p class="letter__ps">P.S. 信看完了，礼物还在后面。</p>
+          </article>
+          <button class="btn btn--gold" id="unfoldButton" type="button">
+            继续拆礼物 <span class="btn__arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 04 · 蛋糕与庆祝 -->
+      <section class="step step--party" id="step4" data-step="4" aria-labelledby="party-title" hidden>
+        <div class="fx fx--fireworks" id="fireworks" aria-hidden="true"></div>
+        <div class="fx fx--balloons" id="balloons" aria-hidden="true"></div>
+        <div class="fx fx--confetti" id="confetti" aria-hidden="true"></div>
+        <div class="step__inner party">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__num">02</span><span class="eyebrow__line" aria-hidden="true"></span>MAKE A WISH</p>
+          <h2 class="party__title" id="party-title" data-step-heading tabindex="-1">
+            <span class="sr-only">生日快乐！</span><span id="typewriter" aria-hidden="true"></span>
+          </h2>
+          <p class="party__script">新的一岁，继续闪闪发光。</p>
+          <div class="cake-wrap" aria-hidden="true">
+            <div class="cake">
+              <span class="plate"></span>
+              <span class="layer layer-bottom"></span>
+              <span class="layer layer-middle"></span>
+              <span class="layer layer-top"></span>
+              <span class="icing"></span>
+              <span class="drip drip1"></span>
+              <span class="drip drip2"></span>
+              <span class="drip drip3"></span>
+              <span class="candle"><span class="flame"></span></span>
+            </div>
+          </div>
+          <p class="party__wish">愿你被爱，也自由自在；<br>想做的事，都慢慢做成。</p>
+          <button class="btn btn--gold" id="secretButton" type="button">
+            嘘——还有一个真的惊喜 <span class="btn__arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="party__hint">这一次，不只是个动画。</p>
+        </div>
+      </section>
+
+      <!-- 05 · 真的 21 元 -->
+      <section class="step step--gift" id="step5" data-step="5" aria-labelledby="gift-title" hidden>
+        <div class="fx fx--confetti" id="goldConfetti" aria-hidden="true"></div>
+        <div class="step__inner gift">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__num">03</span><span class="eyebrow__line" aria-hidden="true"></span>ONE MORE THING</p>
+          <h2 class="gift__title" id="gift-title" data-step-heading tabindex="-1">除了祝福，<br>还有一点「真」的。</h2>
+          <div class="gift-stage">
+            <button class="packet" id="packetButton" type="button" aria-expanded="false" aria-controls="rewardCard">
+              <span class="packet__flap" aria-hidden="true"></span>
+              <span class="packet__body">
+                <span class="packet__to">TO · <span data-recipient>今天的主角</span></span>
+                <span class="packet__wish">一份有分量的<br>生日快乐</span>
+                <span class="packet__seal" aria-hidden="true">拆</span>
+                <span class="packet__hint">轻点 · 看看是多少</span>
+              </span>
+            </button>
+
+            <div class="reward" id="rewardCard" hidden tabindex="-1">
+              <div class="voucher" role="group" aria-label="生日心意：21 元">
+                <div class="voucher__top">
+                  <span class="voucher__label">生日心意券</span>
+                  <span class="voucher__code">NO. 21</span>
+                </div>
+                <div class="voucher__amount" aria-label="21 元">
+                  <span class="voucher__currency">¥</span><span class="voucher__yuan">21</span><span class="voucher__cents">.00</span>
+                </div>
+                <p class="voucher__words">贰拾壹元整 · 真的，不骗你</p>
+                <div class="voucher__cut" aria-hidden="true"></div>
+                <p class="voucher__note">这一份，不在网页里，<br>在我们的微信聊天里等你。</p>
+              </div>
+              <div class="reward__copy">
+                <p><strong>是真的 21 元。</strong></p>
+                <p>回到我们的微信聊天，<br>点开我发给你的红包，或收下转账，<br>这 21 元就会收进你的微信零钱。</p>
+              </div>
+              <button class="btn btn--gold btn--wide" id="openWechatButton" type="button">
+                回聊天，收下这 21 元 <span class="btn__arrow" aria-hidden="true">→</span>
+              </button>
+              <p class="gift__tip" id="wechatTip" role="status" hidden></p>
+              <button class="text-btn" id="replayButton" type="button">从头再看一遍</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <noscript>
+    <div class="noscript">这份生日小惊喜需要开启 JavaScript 才能拆开。</div>
+  </noscript>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
