@@ -5,6 +5,6 @@
  * 金额固定是 21 元；真钱由你在微信聊天里发红包或转账，网页不经手支付。
  */
 window.BIRTHDAY_CONFIG = {
-  recipientName: "",
+  recipientName: "廖子雄",
   senderName: "一个记得你生日的朋友"
 };

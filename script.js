@@ -30,7 +30,8 @@
       node.textContent = recipient;
     });
     var coverScript = document.getElementById('coverScript');
-    if (coverScript) coverScript.textContent = '写给 ' + recipient;
+    if (coverScript) coverScript.textContent = '写给' + recipient;
+    document.title = recipient + '，生日快乐';
   }
   if (sender) {
     document.querySelectorAll('[data-sender]').forEach(function (node) {
