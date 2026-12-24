@@ -6,5 +6,5 @@
  */
 window.BIRTHDAY_CONFIG = {
   recipientName: "廖子雄",
-  senderName: "一个记得你生日的朋友"
+  senderName: "陈畅知"
 };

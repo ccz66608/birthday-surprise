@@ -9,35 +9,35 @@
 /* ---------- Fonts (self-hosted, subsetted for this page) ---------- */
 @font-face {
   font-family: "Noto Serif SC";
-  src: url("fonts/serif-900.woff2?v=2") format("woff2");
+  src: url("fonts/serif-900.woff2?v=3") format("woff2");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Noto Sans SC";
-  src: url("fonts/sans-400.woff2?v=2") format("woff2");
+  src: url("fonts/sans-400.woff2?v=3") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Noto Sans SC";
-  src: url("fonts/sans-500.woff2?v=2") format("woff2");
+  src: url("fonts/sans-500.woff2?v=3") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Ma Shan Zheng";
-  src: url("fonts/script-400.woff2?v=2") format("woff2");
+  src: url("fonts/script-400.woff2?v=3") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "DM Serif Display";
-  src: url("fonts/num-400.woff2?v=2") format("woff2");
+  src: url("fonts/num-400.woff2?v=3") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -775,6 +775,55 @@ button:focus-visible {
 .letter__body p:last-child {
   margin-bottom: 0;
 }
+.letter__riddle {
+  position: relative;
+  z-index: 1;
+  margin-top: 16px;
+  padding: 10px 14px 8px;
+  border-left: 2px solid rgba(176, 125, 55, 0.6);
+  border-radius: 0 10px 10px 0;
+  background: linear-gradient(90deg, rgba(186, 136, 65, 0.1), rgba(186, 136, 65, 0.03));
+}
+.letter__q,
+.letter__a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+.letter__q {
+  justify-content: flex-start;
+  margin-bottom: 2px;
+  font-size: 14px;
+  line-height: 1.65;
+  letter-spacing: 0.01em;
+  color: #5b2a21;
+  text-align: left;
+}
+.letter__a {
+  justify-content: flex-end;
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: clamp(1.5rem, 6.4vw, 1.8rem);
+  line-height: 1.35;
+  color: #8e1b2b;
+}
+.letter__qa {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(154, 107, 46, 0.5);
+  border-radius: 50%;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+  color: #946128;
+}
 .letter__sign {
   position: relative;
   z-index: 1;
@@ -1487,6 +1536,18 @@ button:focus-visible {
     line-height: 1.8;
     margin-bottom: 9px;
   }
+  .letter__riddle {
+    margin-top: 10px;
+    padding: 8px 12px 6px;
+  }
+  .letter__q {
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .letter__a {
+    font-size: 1.45rem;
+    line-height: 1.25;
+  }
   .letter__sign {
     margin-top: 12px;
   }
@@ -1542,6 +1603,31 @@ button:focus-visible {
 }
 
 @media (max-height: 600px) {
+  .letter {
+    padding: 18px 20px 14px;
+  }
+  .letter__kicker {
+    margin-bottom: 6px;
+  }
+  .letter__title {
+    margin-bottom: 8px;
+    font-size: 1.8rem;
+  }
+  .letter__rule {
+    margin-bottom: 12px;
+  }
+  .letter__riddle {
+    margin-top: 8px;
+    padding-top: 7px;
+    padding-bottom: 5px;
+  }
+  .letter__sign {
+    margin-top: 10px;
+    font-size: 1.3rem;
+  }
+  .letter__ps {
+    margin-top: 6px;
+  }
   .cake-wrap {
     height: 172px;
   }
